@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Automotive Engineering Deep Dive",
+  "description": "A world-class, engineering-grade interactive platform for exploring vehicle systems, from hierarchical part architectures to R&D performance simulations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
